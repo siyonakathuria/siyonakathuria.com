@@ -1,0 +1,83 @@
+:root {
+  --ink: #12151f;
+  --paper: #f3f1f0;
+  --blush: #e9c9bb;
+  --blush-light: #f1e2db;
+  --mist: #eceaf0;
+  --muted: #555868;
+  --display: "Red Hat Display", system-ui, sans-serif;
+  --text: "Red Hat Text", system-ui, sans-serif;
+  --side: clamp(24px, 5vw, 72px);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 17px/1.55 var(--text); }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+h1, h2, .card h3, .big-email { font-family: var(--display); font-weight: 500; }
+a { color: var(--blush); }
+a:focus-visible { outline: 3px solid var(--blush); outline-offset: 4px; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 88px var(--side); }
+
+/* Hero */
+.hero { display: flex; flex-wrap: wrap; }
+.hero-text { flex: 999 1 520px; min-width: 0; padding: 32px var(--side) 64px; display: flex; flex-direction: column; justify-content: space-between; gap: 72px; }
+.hero-photo { flex: 1 1 440px; min-width: 0; width: 100%; height: 720px; object-fit: cover; object-position: 54% 50%; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+nav a { color: var(--paper); text-decoration: none; padding: 10px 0; }
+nav a:hover { color: var(--blush); }
+h1 { font-size: clamp(52px, 7.4vw, 96px); line-height: .96; letter-spacing: -.035em; }
+.intro { margin-top: 28px; max-width: 28em; font-size: 21px; line-height: 1.45; color: #cfcbd0; }
+
+/* Buttons */
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.button { padding: 12px 24px; border: 1px solid #7d8090; border-radius: 999px; color: var(--paper); font-weight: 600; text-decoration: none; transition: background .15s, color .15s, border-color .15s; }
+.button:hover { border-color: var(--paper); }
+.button.primary { background: var(--blush); border-color: var(--blush); color: var(--ink); }
+.button.primary:hover { background: #fff; border-color: #fff; }
+
+/* Work */
+.work { background: #fff; color: var(--ink); }
+.work h2 { margin-bottom: 48px; font-size: clamp(34px, 4vw, 52px); line-height: 1.05; letter-spacing: -.025em; }
+.main-roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 24px; }
+.card { min-height: 220px; padding: 32px; border-radius: 6px; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
+.card h3 { font-size: 29px; font-weight: 600; line-height: 1.1; letter-spacing: -.02em; }
+.card .org { margin-top: 6px; }
+.card .result { margin-top: 16px; }
+.card.dark { background: var(--ink); color: var(--paper); }
+.card.dark .org { color: var(--blush); }
+.card.dark .dates { color: #b3b1bb; }
+.card.blush { background: var(--blush-light); }
+.card.blush .org, .card.blush .dates { color: #6b4336; }
+.card.mist { background: var(--mist); }
+.card.mist .org { color: var(--muted); }
+.other-roles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 32px 24px; margin-top: 48px; }
+.other-roles h3, .background h3 { font-size: 19px; font-weight: 600; }
+.dates { font-size: 15px; color: var(--muted); }
+
+/* Background */
+.background { background: var(--mist); color: var(--ink); }
+.columns { display: flex; flex-wrap: wrap; gap: 56px 80px; }
+.columns > div { flex: 1 1 360px; min-width: 0; }
+.background h2 { margin-bottom: 28px; font-size: 36px; line-height: 1.1; letter-spacing: -.02em; }
+.background ul { list-style: none; }
+.background li { padding: 11px 0; border-bottom: 1px solid #c3c1cc; }
+.background li strong { display: block; font-weight: 600; }
+.background li span { color: var(--muted); }
+.background h2.second { margin: 56px 0 17px; }
+
+/* Contact */
+.contact { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.contact p { font-size: 19px; color: #cfcbd0; }
+.contact .buttons { margin-top: 12px; }
+.big-email { font-size: clamp(34px, 6vw, 76px); line-height: 1.05; letter-spacing: -.03em; text-decoration: none; overflow-wrap: anywhere; }
+.big-email:hover { color: #fff; }
+
+@media (max-width: 700px) {
+  .hero-text { gap: 48px; }
+  .hero-photo { height: 480px; }
+  .wrap { padding-top: 64px; padding-bottom: 64px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+}
