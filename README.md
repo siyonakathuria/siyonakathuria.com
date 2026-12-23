@@ -6,10 +6,16 @@ Siyona's personal site. Plain HTML and CSS, hosted free on GitHub Pages. There i
 
 | File | What it holds |
 |---|---|
-| `index.html` | All the text and links |
+| `index.html` | Home page text and links |
+| `content.html` | Content page: videos, Beli and social media work |
 | `styles.css` | Colors, fonts and layout. Colors are listed at the top |
+| `img/rally.jpg` | Rally video picture on the Content page |
 | `img/siyona.jpg` | Photo. Replace it with a file of the same name |
 | `CNAME` | The domain. Leave this alone |
+
+## Still to fill in
+
+In `content.html`, everything in [square brackets] is a blank: the food TikTok handle and link, four videos (cover, title, views) and one line about Beli. Notes in the file show how to add a video cover.
 
 ## Common changes
 
